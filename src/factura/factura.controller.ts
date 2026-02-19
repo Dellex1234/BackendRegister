@@ -132,6 +132,7 @@ export class FacturaController {
       
       throw new InternalServerErrorException(
         `Error al procesar facturas: ${error.message}`
+        
       );
     }
   }
