@@ -459,7 +459,7 @@ async function parsearXml(xmlPath) {
 
 async function main() {
   console.log('🚀 Iniciando automatización SUNAT...');
-  const browser = await chromium.launch({ headless: false, slowMo: 100 });
+  const browser = await chromium.launch({ headless: true, slowMo: 100 });
   const context = await browser.newContext({ viewport: { width: 1280, height: 800 } });
   const page = await context.newPage();
 

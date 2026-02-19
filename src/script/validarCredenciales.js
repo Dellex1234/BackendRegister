@@ -11,7 +11,7 @@ async function validarCredenciales() {
     console.log(`🔐 Iniciando validación para RUC: ${ruc}`);
     
     browser = await chromium.launch({ 
-      headless: false,  // Puedes cambiar a true en producción
+      headless: true,  // Puedes cambiar a true en producción
       slowMo: 500
     });
     
